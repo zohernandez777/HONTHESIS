@@ -20,7 +20,7 @@ This model compares 5 supervised machine learning models for prediciting coronar
 ## 2. Download clone
 
 ```
-git clone the url
+git clone https://github.com/zohernandez777/HONTHESIS.git
 cd HONTHESIS
 ```
 
